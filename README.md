@@ -83,6 +83,4 @@ The Customer Segmentation Dashboard demonstrates how machine learning and busine
 
 By using K-Means clustering and interactive Power BI visualizations, the project provides a better understanding of customer demographics, purchasing behaviour, and spending patterns, helping businesses develop more effective customer-focused strategies.
 
-**Project Category:** Data Analytics and Machine Learning
 
-**Internship Task 2 – Customer Segmentation Project**
